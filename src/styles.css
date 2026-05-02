@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #16343a;
+  background: #f5fbfa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(211, 236, 234, 0.72);
+  backdrop-filter: blur(24px);
+}
+
+.timeline-line {
+  background: linear-gradient(180deg, rgba(74, 155, 255, 0.3), rgba(31, 187, 166, 0.4));
+}
+
+.focus-ring {
+  box-shadow:
+    inset 0 0 0 12px rgba(255, 255, 255, 0.78),
+    0 20px 55px rgba(31, 187, 166, 0.22);
+}
