@@ -3,16 +3,30 @@
 @tailwind utilities;
 
 :root {
-  color: #16343a;
-  background: #f5fbfa;
+  color: #342b25;
+  background: #f7f0e6;
+  font-family:
+    "Noto Sans SC",
+    "HarmonyOS Sans SC",
+    "Source Han Sans SC",
+    "Microsoft YaHei",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "kern" 1, "palt" 1;
 }
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: #f7f0e6;
 }
 
 body {
@@ -20,31 +34,309 @@ body {
   min-width: 320px;
   min-height: 100vh;
   overflow-x: hidden;
+  font-family:
+    "Noto Sans SC",
+    "HarmonyOS Sans SC",
+    "Source Han Sans SC",
+    "Microsoft YaHei",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
 }
 
 button,
 input,
 select,
 textarea {
-  font: inherit;
+  font-family:
+    "Anthropic Sans",
+    "Styrene B",
+    "Styrene A",
+    "Aptos",
+    "Segoe UI Variable Text",
+    "Avenir Next",
+    "Helvetica Neue",
+    "HarmonyOS Sans SC",
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
 }
 
 button {
+  cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
 
-.glass {
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(211, 236, 234, 0.72);
-  backdrop-filter: blur(24px);
+button:disabled {
+  cursor: not-allowed;
 }
 
-.timeline-line {
-  background: linear-gradient(180deg, rgba(74, 155, 255, 0.3), rgba(31, 187, 166, 0.4));
+::selection {
+  background: rgba(197, 107, 78, 0.2);
 }
 
-.focus-ring {
-  box-shadow:
-    inset 0 0 0 12px rgba(255, 255, 255, 0.78),
-    0 20px 55px rgba(31, 187, 166, 0.22);
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.45);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(118, 109, 99, 0.28);
+  border: 3px solid rgba(255, 255, 255, 0.64);
+  border-radius: 999px;
+}
+
+h1,
+h2,
+h3,
+.anthropic-heading {
+  font-family:
+    "DeYiHei",
+    "Smiley Sans",
+    "ZCOOL KuaiLe",
+    "LXGW WenKai",
+    "Source Han Sans SC",
+    "Noto Sans SC",
+    "HarmonyOS Sans SC",
+    "Nunito",
+    "Quicksand",
+    "Poppins",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+  color: #342b25;
+  letter-spacing: 0;
+}
+
+p,
+li,
+.anthropic-copy {
+  font-family:
+    "Noto Sans SC",
+    "HarmonyOS Sans SC",
+    "Source Han Sans SC",
+    "Microsoft YaHei",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+}
+
+.font-display {
+  font-family:
+    "DeYiHei",
+    "Smiley Sans",
+    "ZCOOL KuaiLe",
+    "LXGW WenKai",
+    "Source Han Sans SC",
+    "Noto Sans SC",
+    "HarmonyOS Sans SC",
+    "Nunito",
+    "Quicksand",
+    "Poppins",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+  letter-spacing: 0;
+}
+
+.font-body {
+  font-family:
+    "Noto Sans SC",
+    "HarmonyOS Sans SC",
+    "Source Han Sans SC",
+    "Microsoft YaHei",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+}
+
+.font-ui {
+  font-family:
+    "Anthropic Sans",
+    "Styrene B",
+    "Styrene A",
+    "Aptos",
+    "Segoe UI Variable Text",
+    "Avenir Next",
+    "Helvetica Neue",
+    "HarmonyOS Sans SC",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+}
+
+.print-paper {
+  background:
+    linear-gradient(180deg, rgba(255, 252, 246, 0.98), rgba(255, 249, 240, 0.94));
+}
+
+.paper-card {
+  border: 1px solid rgba(229, 214, 200, 0.9);
+  border-radius: 1.25rem;
+  background: rgba(255, 249, 240, 0.94);
+  box-shadow: 0 10px 30px rgba(52, 43, 37, 0.055);
+}
+
+.soft-chip {
+  border: 1px solid #e5d6c8;
+  border-radius: 999px;
+  background: rgba(247, 240, 230, 0.55);
+  padding: 0.375rem 0.75rem;
+  color: #7a6a5d;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.btn-primary,
+.btn-secondary {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.85rem;
+  padding: 0.55rem 1rem;
+  font-family:
+    "Nunito",
+    "Quicksand",
+    "Poppins",
+    "Noto Sans SC",
+    "HarmonyOS Sans SC",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease,
+    border-color 160ms ease;
+}
+
+.btn-primary {
+  border: 1px solid rgba(197, 107, 78, 0.25);
+  background: #c56b4e;
+  color: #fff9f0;
+}
+
+.btn-primary:hover {
+  background: #a65f48;
+}
+
+.btn-secondary {
+  border: 1px solid #e5d6c8;
+  background: rgba(255, 252, 246, 0.72);
+  color: #7a6a5d;
+}
+
+.btn-secondary:hover {
+  color: #342b25;
+  background: rgba(247, 240, 230, 0.86);
+}
+
+.btn-primary:active,
+.btn-secondary:active {
+  transform: scale(0.985);
+}
+
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(197, 107, 78, 0.16);
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled {
+  opacity: 0.55;
+  transform: none;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.loading-step {
+  border: 1px solid #e5d6c8;
+  border-radius: 0.85rem;
+  background: rgba(247, 240, 230, 0.45);
+  padding: 0.75rem;
+  color: #7a6a5d;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.loading-step-active {
+  border-color: rgba(197, 107, 78, 0.32);
+  background: rgba(197, 107, 78, 0.08);
+  color: #342b25;
+}
+
+.app-shell {
+  padding-left: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .app-shell {
+    padding-left: var(--sidebar-offset, 18rem);
+    transition: padding-left 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+.stage-route {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(150px, 1fr));
+  gap: 18px;
+  overflow-x: auto;
+  padding: 4px 4px 18px;
+  position: relative;
+}
+
+.stage-route::before {
+  content: "";
+  position: absolute;
+  left: 42px;
+  right: 42px;
+  top: 32px;
+  height: 3px;
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, rgba(197, 107, 78, 0.5), rgba(166, 95, 72, 0.28), rgba(52, 43, 37, 0.14));
+  z-index: 0;
+}
+
+.stage-node {
+  position: relative;
+  z-index: 1;
+  min-width: 150px;
+}
+
+@media (max-width: 1024px) {
+  .stage-route {
+    grid-template-columns: repeat(6, minmax(170px, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
 }
